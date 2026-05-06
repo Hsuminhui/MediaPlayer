@@ -14,4 +14,4 @@
   4. 點擊**停止**按鈕，停止播放影片
 
 ## 操作介面
-<img width="538" height="469" alt="image" src="https://github.com/user-attachments/assets/3046a45c-7c01-484b-9709-32b262e89af6" />
+<img width="536" height="468" alt="image" src="https://github.com/user-attachments/assets/848284a9-5b57-4772-b03b-9ff715f6f712" />
